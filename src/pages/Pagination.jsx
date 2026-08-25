@@ -28,11 +28,11 @@ const Pagination = () => {
           <ProductCard key={val.id} product={val} />
         ))}
       </div>
-      <div className="flex gap-5 items-center">
+      <div className="flex gap-5 items-center pb-5">
         <button
           disabled={page === 0}
           onClick={() => setPage(page - 1)}
-          className="p-3 bg-gray-600 text-white rounded-xl"
+          className="px-7 py-3 font-semibold bg-red-600 hover:bg-red-700 transition text-white rounded-xl"
         >
           Prev
         </button>
@@ -42,7 +42,7 @@ const Pagination = () => {
         <button
           disabled={page >= totalPages - 1}
           onClick={() => setPage(page + 1)}
-          className="p-3 bg-gray-600 text-white rounded-xl"
+          className="px-7 py-3 font-semibold bg-red-600 hover:bg-red-700 transition text-white rounded-xl"
         >
           Next
         </button>

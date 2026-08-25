@@ -4,8 +4,6 @@ A React.js project demonstrating **Pagination** and **Infinite Scroll** using **
 
 The project focuses on preventing unnecessary API calls when users navigate between pages or revisit already-loaded data.
 
-## 🚀 Live Demo - https://wasim2934.github.io/pagination-and-Infinite-scroll/
-
 ## 📸 Screenshots
 
 ### Pagination
