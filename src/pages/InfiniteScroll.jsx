@@ -27,7 +27,7 @@ const Infinite = () => {
         {allProducts.map((val) => (
           <ProductCard key={val.id} product={val} />
         ))}
-      </div>
+      </div>         
       {hasNextPage && (
         <button className="border px-10 py-4 rounded-full hover:bg-blue-600 transition hover:text-white" onClick={() => fetchNextPage()}>
           {isFetchingNextPage ? "Loading.." : "Load more"}

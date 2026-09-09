@@ -35,7 +35,7 @@ const Pagination = () => {
           className="px-7 py-3 font-semibold bg-red-600 hover:bg-red-700 transition text-white rounded-xl"
         >
           Prev
-        </button>
+        </button>                      
         <p>
           page {page + 1} of {totalPages}
         </p>
